@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Venezuela Travel - Descubre el Corazón de Venezuela</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-fixed": "#271900",
+                    "surface": "#fdf8f5",
+                    "on-surface": "#1c1b1a",
+                    "error-container": "#ffdad6",
+                    "on-primary-fixed-variant": "#004e5f",
+                    "primary-container": "#00b4d8",
+                    "inverse-surface": "#31302e",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#bcc9ce",
+                    "surface-bright": "#fdf8f5",
+                    "primary-fixed-dim": "#4cd6fb",
+                    "secondary-container": "#ffb702",
+                    "surface-tint": "#00677d",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#001f27",
+                    "on-secondary-container": "#6b4b00",
+                    "tertiary-fixed-dim": "#95d4b3",
+                    "secondary-fixed-dim": "#ffba27",
+                    "primary": "#00677d",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "primary-fixed": "#b3ebff",
+                    "tertiary-container": "#74b293",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e6e2de",
+                    "tertiary": "#2c694e",
+                    "on-tertiary-container": "#00442d",
+                    "on-secondary-fixed-variant": "#5e4100",
+                    "surface-variant": "#e6e2de",
+                    "surface-container-high": "#ece7e4",
+                    "surface-container": "#f1ede9",
+                    "on-tertiary-fixed-variant": "#0e5138",
+                    "on-tertiary-fixed": "#002114",
+                    "tertiary-fixed": "#b1f0ce",
+                    "secondary-fixed": "#ffdea9",
+                    "on-primary-container": "#00414f",
+                    "on-error": "#ffffff",
+                    "surface-dim": "#ddd9d6",
+                    "secondary": "#7d5800",
+                    "background": "#fdf8f5",
+                    "surface-container-low": "#f7f3ef",
+                    "inverse-on-surface": "#f4f0ec",
+                    "on-background": "#1c1b1a",
+                    "on-surface-variant": "#3d494d",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#4cd6fb",
+                    "outline": "#6d797e"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "48px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "16px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Hanken Grotesk"],
+                    "label-md": ["Hanken Grotesk"],
+                    "display-lg-mobile": ["Plus Jakarta Sans"],
+                    "headline-md": ["Plus Jakarta Sans"],
+                    "headline-lg": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "body-md": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "800"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.6) 100%);
+        }
+        .glass-card {
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.7);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar (Shared Component) -->
+<nav class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-md dark:bg-surface-container/70 shadow-sm transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-desktop py-4 w-full max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">
+                Venezuela Travel
+            </div>
+<div class="hidden md:flex gap-gutter items-center">
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1" href="#">Destinations</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Tours</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Hotels</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Transport</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Experience</a>
+</div>
+<div class="flex items-center gap-base">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md transition-all hover:bg-primary-container hover:text-on-primary-container">
+                    Plan Your Trip
+                </button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen w-full overflow-hidden flex items-center">
+<div class="absolute inset-0 z-0">
+<img alt="Angel Falls" class="w-full h-full object-cover" data-alt="A breathtaking cinematic wide shot of Angel Falls, the world's highest uninterrupted waterfall, cascading from the flat-topped Auyán-tepui mountain into a lush Amazonian rainforest. The scene is captured at sunrise with golden light catching the mist of the waterfall against a deep blue and emerald green jungle canopy. The atmosphere is majestic, pristine, and vibrant, reflecting a high-end adventure travel aesthetic with a natural Caribbean brilliance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXmezG8KbwQGpBoNKfpoU6gTmYq8muVxCohsf4WjVdF4VPn0KLlA_LINP5MNmwDz9IrT9I8dkSjPWN_s1jFW1RLcxqT0cTi2GupHHxdPg5ODFergbEP8KW_dqBQ-JG9q2MA-PBVHkqaIg-kK_G3V8WzgF-7FhKeAvEi_-AM5hNbaZGgMyBg8ekXGeamMmJSYbxEIPb6K_Pb_8h52YAYJBkPgCGyEr8W_vCSbtmbO8Ble5o2LX2C8qPp6H3_09cB6HcLX36q9VMZ_lR"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 px-margin-desktop max-w-container-max mx-auto w-full text-white">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1 bg-secondary-container text-on-secondary-container rounded-full font-label-md mb-gutter">
+                        VENEZUELA ES TU DESTINO
+                    </span>
+<h1 class="font-display-lg text-display-lg mb-gutter">Descubre el Corazón de Venezuela</h1>
+<p class="font-body-lg text-body-lg mb-10 opacity-90 max-w-xl">
+                        Desde las majestuosas caídas del Salto Ángel hasta las aguas turquesas de Los Roques. Vive la aventura más pura del continente americano.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-gutter">
+<button class="bg-primary-container text-on-primary-container px-10 py-4 rounded-full font-label-md text-lg hover:scale-105 transition-transform">
+                            Explorar Ahora
+                        </button>
+<button class="border-2 border-white text-white px-10 py-4 rounded-full font-label-md text-lg hover:bg-white/10 backdrop-blur-sm transition-colors">
+                            Ver Galería
+                        </button>
+</div>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white animate-bounce flex flex-col items-center">
+<span class="font-label-md mb-2">Deslizar</span>
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</section>
+<!-- Featured Destinations -->
+<section class="py-24 px-margin-desktop max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-gutter">
+<div class="max-w-2xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Destinos Emblemáticos</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Explora los tesoros naturales mejor guardados de Sudamérica. Paisajes que desafían la imaginación y conectan con el alma.
+                    </p>
+</div>
+<a class="text-primary font-label-md flex items-center gap-2 hover:underline" href="#">
+                    Ver Todos los Destinos <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Canaima Card -->
+<div class="group relative overflow-hidden rounded-xl h-[500px] shadow-sm transition-all hover:shadow-xl hover:-translate-y-2">
+<img alt="Canaima National Park" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A stunning aerial view of Canaima National Park featuring the unique ancient tepui table-top mountains surrounded by dense emerald green rainforest. The lighting is crisp and natural, highlighting the textures of the rock formations and the winding rivers below. The overall mood is epic and serene, emphasizing the raw, prehistoric beauty of the Venezuelan Amazon with a professional travel magazine quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCciPjg3hKtezX9vAJvkjJVGfq5T1VuEvLJppQQAQQgL9ajhaT04dJ3ANl9fjKRIbSgDW7UTfpScJ6Wx6wJjSnPJMv8DW2qsSeLuINx1M9jvUVOcaW4cLehdGd4ctkygFOypyk_L8PRMolgNUvLhIhLvO4bSDL1w5uP4ej486kBJ_M7N5CFrOyoD6b3imeyiSXZNEWtTwey6UXztxdMWjUR3K2NHaBCBffcUAtLjcdaoPy3zX3AcZrTanCSGsmGEajtPF7OSfRR2kLV"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8 w-full text-white">
+<span class="bg-tertiary-container text-on-tertiary-container px-3 py-1 rounded-full text-xs font-label-md mb-4 inline-block">UNESCO Site</span>
+<h3 class="font-headline-md text-headline-md mb-2">Canaima</h3>
+<p class="font-body-md opacity-80 mb-4">La tierra de los tepuyes milenarios y saltos de agua infinitos.</p>
+<button class="w-full py-3 border border-white/30 rounded-lg backdrop-blur-md hover:bg-white hover:text-primary transition-colors font-label-md">Explorar Destino</button>
+</div>
+</div>
+<!-- Los Roques Card -->
+<div class="group relative overflow-hidden rounded-xl h-[500px] shadow-sm transition-all hover:shadow-xl hover:-translate-y-2">
+<img alt="Los Roques Archipelago" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A high-contrast tropical scene of Los Roques Archipelago showing crystal clear turquoise waters and blindingly white sand cays under a bright blue sky. A solitary wooden boat floats on the glassy surface, creating soft ripples. The lighting is high-key and vibrant, capturing the essence of a luxury Caribbean paradise with pristine natural colors and a sophisticated, calm atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsEHDxbeDCskAsGmavq4wy8WygPAfPDEuTtvs7r_hrtuDB29oS6VVy7jK-57GNB699BnMJvK6MErsjnzqZQ_IwClmtrpTapfZ4Uxz4ujLiqebAfJO73-UYv0tygzNiXWvo-TUrhToyzNUz5K8aT-o7_8o5xbNv8lzcxcrMD4U46_j8u3Yzr47JMd_rpOIzzSN7t36rBPrcl_sE-u8w-OxjNJgaRc_iQXe73z_etcK7iTlN2rzoFfHwmiXprZTAEAmwKLQCE5fdo8p6"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8 w-full text-white">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-xs font-label-md mb-4 inline-block">Beach Paradise</span>
+<h3 class="font-headline-md text-headline-md mb-2">Los Roques</h3>
+<p class="font-body-md opacity-80 mb-4">El archipiélago de coral más espectacular del Caribe.</p>
+<button class="w-full py-3 border border-white/30 rounded-lg backdrop-blur-md hover:bg-white hover:text-primary transition-colors font-label-md">Explorar Destino</button>
+</div>
+</div>
+<!-- Isla de Margarita Card -->
+<div class="group relative overflow-hidden rounded-xl h-[500px] shadow-sm transition-all hover:shadow-xl hover:-translate-y-2">
+<img alt="Isla de Margarita" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A vibrant sunset view over a coastal beach in Isla de Margarita, Venezuela, with orange and purple hues reflecting off the gentle Caribbean waves. Traditional colorful architecture or beach palms are silhouetted against the warm sky. The visual style is modern, inviting, and clean, showcasing the blend of cultural vibrancy and natural leisure that defines the Pearl of the Caribbean." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQx7g1hs-Y6E1mOny7EbMV0NgRQIVyAiI7lJ3cqY03MX-oRy0GhPxVhj9q5hMacn9GbHL5VQ7PsUzPP9zNYDxlifOxpSmTNfcA4dwvZFZWpb5sCfEyPtF_DwXXM-hJz4wC9QTUasr5G-9eOwWALAEbyjeEgoyxKPW81gSn5haWxXnZMM391B_4-1ezI9WcDh5gPwaOYjGUDlpYIb0dIIABOS4eOFYLyHe1C2RhJiwO_iiR_RljX7vaKM7FvTUEI6uEtCENzQBc8pvi"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8 w-full text-white">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-label-md mb-4 inline-block">Island Life</span>
+<h3 class="font-headline-md text-headline-md mb-2">Isla de Margarita</h3>
+<p class="font-body-md opacity-80 mb-4">Cultura, gastronomía y playas doradas en un solo lugar.</p>
+<button class="w-full py-3 border border-white/30 rounded-lg backdrop-blur-md hover:bg-white hover:text-primary transition-colors font-label-md">Explorar Destino</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="bg-surface-container-low py-24">
+<div class="px-margin-desktop max-w-container-max mx-auto text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Servicios Premium</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Nos encargamos de cada detalle para que tu única preocupación sea disfrutar de la experiencia.
+                </p>
+</div>
+<div class="px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface p-10 rounded-2xl shadow-sm border border-outline-variant/30 text-center hover:shadow-md transition-shadow">
+<div class="w-20 h-20 bg-primary-container/20 rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="explore">explore</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Tours</h3>
+<p class="font-body-md text-on-surface-variant">Guías expertos locales certificados para expediciones seguras y enriquecedoras en todo el territorio nacional.</p>
+</div>
+<div class="bg-surface p-10 rounded-2xl shadow-sm border border-outline-variant/30 text-center hover:shadow-md transition-shadow">
+<div class="w-20 h-20 bg-secondary-container/20 rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-secondary text-4xl" data-icon="hotel">hotel</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Alojamiento</h3>
+<p class="font-body-md text-on-surface-variant">Desde ecologdes de lujo en la selva hasta exclusivos hoteles boutique frente al Mar Caribe.</p>
+</div>
+<div class="bg-surface p-10 rounded-2xl shadow-sm border border-outline-variant/30 text-center hover:shadow-md transition-shadow">
+<div class="w-20 h-20 bg-tertiary-container/20 rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-tertiary text-4xl" data-icon="flight">flight</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Transporte</h3>
+<p class="font-body-md text-on-surface-variant">Logística integrada de vuelos chárter, traslados privados y transporte especializado para zonas de difícil acceso.</p>
+</div>
+</div>
+</section>
+<!-- About Section (Asymmetric) -->
+<section class="py-32 px-margin-desktop max-w-container-max mx-auto overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-secondary-container rounded-full opacity-20 blur-3xl"></div>
+<div class="relative z-10 rounded-3xl overflow-hidden shadow-2xl">
+<img alt="Venezuelan Culture" class="w-full h-auto aspect-[4/5] object-cover" data-alt="A vibrant and professional portrait of Venezuelan cultural life, featuring traditional craftwork or a glimpse of local festival dancers in rhythmic motion. The lighting is warm and golden, emphasizing rich textures of fabric and wood. The composition is artistic and clean, framed with a modern editorial aesthetic that celebrates the deep human biodiversity and heritage of the country against a soft-focus background of colonial architecture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7E8TEFg6ML8FYhO0DqWyatBM8sF45UoBCj9_8j0aZTvTKGfXKkxWj5VGO15kGE1__PuktV2n0Z84zIE5A8gTPxD0gDGB3_5KmpLsYfqlxMl1jMmUzV-8k96FverOm0_8WjgexadvxSmSg2mlqvqt0CB43g1xsM4DkC1e8r1aoLfg_ohYSHYbs-WHd4k2Wk84RelZ3CvoLRKkWg7hcPSA1s_9iyMDYv9BhcJklHcXKdphKNhoOqtSYz4aEn5I_G8UFCyVeEHfy1aAI"/>
+</div>
+<div class="absolute -bottom-8 -right-8 glass-card p-6 rounded-2xl shadow-lg border border-white/50 hidden md:block max-w-xs">
+<p class="font-label-md text-primary mb-2">Biodiversidad Única</p>
+<p class="font-body-md text-on-surface-variant italic text-sm">"Venezuela es uno de los 17 países megadiversos del mundo, albergando miles de especies únicas."</p>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<span class="font-label-md text-secondary tracking-widest">NUESTRA HERENCIA</span>
+<h2 class="font-display-lg text-4xl lg:text-5xl text-primary leading-tight">Un mosaico de vida y cultura vibrante</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Venezuela no es solo un destino; es un encuentro con la naturaleza en su estado más puro. Nuestra tierra es un crisol donde los picos nevados de los Andes se encuentran con las llanuras infinitas y las selvas impenetrables del Amazonas.
+                    </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Más allá de sus paisajes, la verdadera riqueza reside en su gente: una cultura cálida, hospitalaria y apasionada que te invita a descubrir los sabores, ritmos y tradiciones que hacen de este rincón del mundo algo inolvidable.
+                    </p>
+<div class="grid grid-cols-2 gap-base mt-4">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md">Mega-diversidad natural</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md">Herencia Colonial</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md">Gastronomía Única</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<span class="font-label-md">Hospitalidad Legendaria</span>
+</div>
+</div>
+<div class="mt-8">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-md hover:shadow-lg transition-all flex items-center gap-4 group">
+                            Nuestra Historia <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">east</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="bg-primary py-24 px-margin-desktop">
+<div class="max-w-4xl mx-auto glass-card p-12 md:p-16 rounded-[40px] shadow-2xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary-container/20 rounded-full -mr-32 -mt-32 blur-3xl"></div>
+<div class="relative z-10 text-center">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Prepárate para la aventura</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-xl mx-auto">
+                        Suscríbete para recibir guías exclusivas, ofertas de tours y noticias sobre los destinos más espectaculares de Venezuela.
+                    </p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-2xl mx-auto" onsubmit="event.preventDefault(); alert('¡Gracias por suscribirte!');">
+<div class="flex-grow">
+<input class="w-full px-6 py-4 rounded-full border border-outline-variant bg-surface focus:outline-none focus:ring-2 focus:ring-primary/50 font-body-md" placeholder="Tu correo electrónico" required="" type="email"/>
+</div>
+<button class="bg-primary text-on-primary px-10 py-4 rounded-full font-label-md hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-md" type="submit">
+                            Suscribirme
+                        </button>
+</form>
+<p class="font-label-md text-xs text-on-surface-variant/60 mt-6">Respetamos tu privacidad. Puedes cancelar tu suscripción en cualquier momento.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="w-full bg-surface-container-lowest dark:bg-surface-container-highest">
+<div class="flex flex-col md:flex-row justify-between items-center px-margin-desktop py-gutter w-full max-w-container-max mx-auto border-t border-outline-variant/10">
+<div class="mb-gutter md:mb-0">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">
+                    Venezuela Travel
+                </div>
+<p class="font-body-md text-on-surface-variant mt-2 max-w-xs text-center md:text-left">
+                    Promoviendo la belleza natural y cultural de nuestra tierra para el mundo.
+                </p>
+</div>
+<div class="flex flex-wrap justify-center gap-gutter mb-gutter md:mb-0">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">About Us</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Contact</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">Terms of Service</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors" href="#">FAQ</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-all" href="#">
+<span class="material-symbols-outlined text-lg">share</span>
+</a>
+</div>
+</div>
+<div class="w-full py-6 text-center border-t border-outline-variant/10">
+<p class="font-body-md text-body-md text-on-surface-variant opacity-70">
+                © 2024 Venezuela Tourism Board. All rights reserved.
+            </p>
+</div>
+</footer>
+<script>
+        // Micro-interaction: Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2');
+                nav.classList.add('shadow-md');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.remove('py-2');
+                nav.classList.remove('shadow-md');
+                nav.classList.add('py-4');
+            }
+        });
+
+        // Intersection Observer for fade-in effects
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            if (!section.classList.contains('h-screen')) {
+                section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+                observer.observe(section);
+            }
+        });
+    </script>
+</body></html>
